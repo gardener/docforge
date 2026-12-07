@@ -7,7 +7,6 @@ package downloader_test
 import (
 	"context"
 	"embed"
-	_ "embed"
 	"errors"
 	"testing"
 

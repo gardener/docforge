@@ -6,7 +6,6 @@ package repositoryhost_test
 
 import (
 	"embed"
-	_ "embed"
 
 	"github.com/gardener/docforge/pkg/registry/repositoryhost"
 	. "github.com/onsi/ginkgo"

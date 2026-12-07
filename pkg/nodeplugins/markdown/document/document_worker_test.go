@@ -10,8 +10,6 @@ import (
 	"fmt"
 	"testing"
 
-	_ "embed"
-
 	"github.com/gardener/docforge/pkg/manifest"
 	"github.com/gardener/docforge/pkg/nodeplugins/markdown/document"
 	"github.com/gardener/docforge/pkg/nodeplugins/markdown/linkresolver"

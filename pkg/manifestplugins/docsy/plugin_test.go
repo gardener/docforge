@@ -9,8 +9,6 @@ import (
 	"fmt"
 	"testing"
 
-	_ "embed"
-
 	"github.com/gardener/docforge/pkg/manifest"
 	"github.com/gardener/docforge/pkg/manifestplugins/docsy"
 	"github.com/gardener/docforge/pkg/manifestplugins/markdown"
