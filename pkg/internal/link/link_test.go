@@ -3,8 +3,6 @@ package link_test
 import (
 	"testing"
 
-	_ "embed"
-
 	"github.com/gardener/docforge/pkg/internal/link"
 	"github.com/gardener/docforge/pkg/internal/must"
 	. "github.com/onsi/ginkgo"

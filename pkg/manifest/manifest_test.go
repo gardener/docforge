@@ -10,8 +10,6 @@ import (
 	"fmt"
 	"testing"
 
-	_ "embed"
-
 	"github.com/gardener/docforge/pkg/manifest"
 	"github.com/gardener/docforge/pkg/registry"
 	"github.com/gardener/docforge/pkg/registry/repositoryhost"
